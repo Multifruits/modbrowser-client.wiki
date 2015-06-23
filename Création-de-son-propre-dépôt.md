@@ -8,13 +8,13 @@ Avant de commencer vous aurez besoin de :
 La première étape consiste à mettre en ligne une copie de l'API disponible [ici](https://github.com/Multifruits/modbrowser-api/commit/c7afb80c4fd4e8562011d090ada3b397086a646b).  
 
 Ensuite éditez les lignes suivantes selon votre cas :  
-`$host = ''; // Database host`
-`$name = ''; // Database name`
-`$id = ''; // Database ID`
-`$pwd = ''; // Database password`
+`$host = ''; // Database host
+$name = ''; // Database name
+$id = ''; // Database ID
+$pwd = ''; // Database password`
 
-`$modtable = 'mb_mods'; // Mods table name`
-`$versiontable = 'mb_version'; // Versions table name`
+$modtable = 'mb_mods'; // Mods table name
+$versiontable = 'mb_version'; // Versions table name`
 
 
 Accédez enfin à l'URL de votre API (en rajoutant à sa fin ?mode=install). Les tables nécessaires à son fonctionnement seront automatiquement créées.  
