@@ -6,3 +6,11 @@ Pour installer ces plugins, il vous suffit de placer le fichier `.json` dans le 
 
 **ATTENTION :** Chacun est libre de mettre ce qu'il veut dans son dépôt. Alors si les dépôts peuvent contenir des mods, ils peuvent aussi contenir des virus informatiques. Pour éviter cela utilisez les **dépôts officiels** (maintenus par nous) ou les **dépôts bénéficiant d'une bonne réputation**.
 
+
+### Installation
+Dans **modbrowser**, vous avez deux choix  :  
+* Télécharger la **dernière version stable** (_recommandé_) : [ici](https://github.com/Multifruits/modbrowser-client/releases/latest)
+* Télécharger la **dernière version instable** (_beuguée, déconseillée d'utilisation mais ayant plus de fonctionnalités_) : [ici](https://github.com/Multifruits/modbrowser-client/releases)  
+
+Une fois que vous êtes sur la bonne page, cliquez sur **le premier lien en dessous de "Downloads"**. Vous aurez une archive _.ZIP_.  
+Dézippez cette archive et lancez `modbrowser.exe`.
