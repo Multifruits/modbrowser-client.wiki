@@ -1,0 +1,8 @@
+# La notion de dépôts  
+Dans **modbrowser**, un _dépôt_ est en quelques sortes un "conteneur à mods".  
+Chacun peut créer et gérer son propre dépôt, qu'il relie au client par le biais d'un plugin.  
+Pour installer ces plugins, il vous suffit de placer le fichier `.json` dans le dossier `plugins` se trouvant à côté de `modbrowser.exe`.  
+**modbrowser** les détectera et les chargera automatiquement.
+
+**ATTENTION :** Chacun est libre de mettre ce qu'il veut dans son dépôt. Alors si les dépôts peuvent contenir des mods, ils peuvent aussi contenir des virus informatiques. Pour éviter cela utilisez les **dépôts officiels** (maintenus par nous) ou les **dépôts bénéficiant d'une bonne réputation**.
+
