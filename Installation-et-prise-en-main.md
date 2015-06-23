@@ -17,6 +17,8 @@ Dézippez cette archive et lancez `modbrowser.exe`.
 
 
 ### Prise en main
-Lorsque vous aurez lancé **modbrowser**, pour installer un mod cliquez sur `Installation` dans la barre latérale en haut puis `Mod`.  
+Lorsque vous aurez lancé **modbrowser**, pour installer un mod cliquez sur `Installation` dans la barre de menu en haut puis `Mod`.  
 Choisissez le mod que vous voulez installer puis sa version et cliquez sur "Installer".  
 Votre mod sera installé automatiquement en quelques secondes !
+
+**A partir de la v2.0**, vous avez la nécessité d'utiliser des plugins pour installer des mods. Comme il n'y en a pas par défaut, téléchargez-en un depuis notre site internet, mettez-les dans le dossier `plugins`, séléctionnez-les dans le menu déroulant de la barre de menu en haut et répétez les étapes du début de section pour le jeu de votre choix.
