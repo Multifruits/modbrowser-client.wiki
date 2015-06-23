@@ -12,5 +12,11 @@ Dans **modbrowser**, vous avez deux choix  :
 * Télécharger la **dernière version stable** (_recommandé_) : [ici](https://github.com/Multifruits/modbrowser-client/releases/latest)
 * Télécharger la **dernière version instable** (_beuguée, déconseillée d'utilisation mais ayant plus de fonctionnalités_) : [ici](https://github.com/Multifruits/modbrowser-client/releases)  
 
-Une fois que vous êtes sur la bonne page, cliquez sur **le premier lien en dessous de "Downloads"**. Vous aurez une archive _.ZIP_.  
+Une fois que vous êtes sur la bonne page, cliquez sur **le premier lien en dessous de "Downloads"**. Vous aurez une archive _.ZIP_.   
 Dézippez cette archive et lancez `modbrowser.exe`.
+
+
+### Prise en main
+Lorsque vous aurez lancé **modbrowser**, pour installer un mod cliquez sur `Installation` dans la barre latérale en haut puis `Mod`.  
+Choisissez le mod que vous voulez installer puis sa version et cliquez sur "Installer".  
+Votre mod sera installé automatiquement en quelques secondes !
