@@ -41,7 +41,7 @@ Pour ce faire prenez exemple sur le code suivant :
 }
 ```
 
-Modifiez le selon votre cas et enregistrez-le en `.json` pour ensuite le distribuer à votre utilisateur qui le placeront dans le dossier `plugins`.  
-C'est bon, vous êtes prêt à utiliser votre plugin !  
+Modifiez le selon votre cas et enregistrez-le en `.json` pour ensuite le distribuer à vos utilisateurs qui le placeront dans le dossier `plugins`.  
+C'est bon, vous êtes prêt à télécharger des mods depuis votre dépôt !  
 
-Pour ajouter des mods, éditez les tables des mods et des versions en reliant chaque version à un mod (via PhpMyAdmin ou autre).
+**Pour ajouter des mods**, éditez les tables des mods et des versions en reliant chaque version à un mod (via _PhpMyAdmin_ ou autre).
